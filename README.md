@@ -78,8 +78,8 @@ A modern, responsive registration webpage with visitor counter and day/night mod
 
 3. **Clone your repository**
    ```bash
-   cd /opt/team-wolf-portal
-   git clone <your-repo-url> .
+   cd /opt/registration-app
+   git clone https://github.com/Dineshk-A/new-registration-app.git .
    ```
 
 4. **Deploy the application**

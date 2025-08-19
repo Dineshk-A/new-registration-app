@@ -40,8 +40,8 @@ ssh -i your-key-pair.pem ec2-user@your-ec2-public-ip
 
 ### Step 3: Clone Your Repository
 ```bash
-cd /opt/team-wolf-portal
-git clone https://github.com/your-username/new-registration-app.git .
+cd /opt/registration-app
+git clone https://github.com/Dineshk-A/new-registration-app.git .
 ```
 
 ### Step 4: Deploy the Application
@@ -113,7 +113,7 @@ docker-compose up --build -d
 mkdir -p ~/backups
 
 # Copy database file
-cp /opt/team-wolf-portal/data/database.db ~/backups/database-$(date +%Y%m%d-%H%M%S).db
+cp /opt/registration-app/data/database.db ~/backups/database-$(date +%Y%m%d-%H%M%S).db
 ```
 
 ### Restore Database
@@ -122,7 +122,7 @@ cp /opt/team-wolf-portal/data/database.db ~/backups/database-$(date +%Y%m%d-%H%M
 docker-compose down
 
 # Restore database
-cp ~/backups/database-YYYYMMDD-HHMMSS.db /opt/team-wolf-portal/data/database.db
+cp ~/backups/database-YYYYMMDD-HHMMSS.db /opt/registration-app/data/database.db
 
 # Start the application
 docker-compose up -d
@@ -176,7 +176,7 @@ ssh -i your-key-pair.pem ec2-user@your-ec2-public-ip
 docker-compose logs
 
 # Check if all files are present
-ls -la /opt/team-wolf-portal
+ls -la /opt/registration-app
 
 # Rebuild from scratch
 docker-compose down
@@ -188,7 +188,7 @@ docker-compose up -d
 ```bash
 # Reset database (WARNING: This will delete all data)
 docker-compose down
-rm -f /opt/team-wolf-portal/data/database.db
+rm -f /opt/registration-app/data/database.db
 docker-compose up -d
 ```
 
