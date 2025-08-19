@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Portal - Team Wolf</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Team Wolf Portal</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active" data-tab="home">
+                    <i class="fas fa-home"></i> Home
+                </a>
+                <a href="#register" class="nav-link" data-tab="register">
+                    <i class="fas fa-user-plus"></i> Register
+                </a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Home Tab -->
+        <div class="tab-content active" id="home">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1>Welcome to Team Wolf</h1>
+                    <p>Your gateway to amazing opportunities and connections</p>
+                    
+                    <div class="visitor-counter">
+                        <div class="counter-card">
+                            <i class="fas fa-eye"></i>
+                            <div class="counter-info">
+                                <span class="counter-label">Total Visitors</span>
+                                <span class="counter-number" id="visitorCount">Loading...</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="switchTab('register')">
+                            Get Started
+                        </button>
+                        <button class="btn btn-secondary" onclick="scrollToFooter()">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="floating-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Join Our Community</h3>
+                        <p>Connect with like-minded individuals</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features-section">
+                <h2>Why Choose Team Wolf?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Secure</h3>
+                        <p>Your data is protected with industry-standard security</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-rocket"></i>
+                        <h3>Fast</h3>
+                        <p>Lightning-fast registration and onboarding process</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-heart"></i>
+                        <h3>Community</h3>
+                        <p>Join a supportive and vibrant community</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Registration Tab -->
+        <div class="tab-content" id="register">
+            <div class="registration-section">
+                <div class="registration-container">
+                    <div class="registration-header">
+                        <h2>Join Team Wolf</h2>
+                        <p>Fill out the form below to get started</p>
+                    </div>
+                    
+                    <form class="registration-form" id="registrationForm">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fas fa-user"></i>
+                                Full Name
+                            </label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                Email Address
+                            </label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">
+                                <i class="fas fa-phone"></i>
+                                Phone Number (Optional)
+                            </label>
+                            <input type="tel" id="phone" name="phone">
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-user-plus"></i>
+                            Register Now
+                        </button>
+                    </form>
+                    
+                    <div class="success-message" id="successMessage" style="display: none;">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Registration Successful!</h3>
+                        <p>Welcome to Team Wolf. You'll receive a confirmation email shortly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>&copy; 2024 Created by <strong>Dinesh Kumar - Team Wolf</strong></p>
+                <p>Built with ❤️ for the community</p>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Terms of Service</a>
+                <a href="#" class="footer-link">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
